@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+data_root/
+output/intermediate/
+*.nc
+*.nr

@@ -1,0 +1,193 @@
+case,stratum,contrast,d_RMSVD,ci_lo,ci_hi,significant
+Baiu2018,all,TV-L1 default + JMA height  minus  JMA AMV (operational),3.382550027373431,0.7705002472859224,5.694781819773127,True
+Baiu2018,all,TV-L1 tuned + JMA height  minus  JMA AMV (operational),0.15225569297882569,-0.28685959434038244,0.5693602516541393,False
+Baiu2018,all,JMA vector + EBBT height  minus  JMA AMV (operational),3.6166324366702964,1.3000847610811506,6.160504598303009,True
+Baiu2018,all,JMA vector + CLP median height  minus  JMA AMV (operational),3.1435586322399383,0.8106470838716789,5.773073479984969,True
+Baiu2018,all,JMA vector + CLP top25 height  minus  JMA AMV (operational),2.1663435040613956,0.6242828223341891,3.990814623123239,True
+Baiu2018,all,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.748833079653707,0.3076051765892885,1.2097207118318316,True
+Baiu2018,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.022006555814065187,-0.46911852191672204,0.5164647126195644,False
+Baiu2018,all,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.806850155557231,0.26217269173466473,3.5773879212394664,True
+Baiu2018,all,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),2.882413521711288,0.4905973785522992,5.4798172602066,True
+Baiu2018,all,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-3.230294334394605,-5.604775877919123,-0.6808994616214992,True
+Baiu2018,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.7848435997431658,-3.5034523639846196,-0.43144466242943835,True
+Baiu2018,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-2.860406965897223,-5.4505089234247786,-0.5470314175831309,True
+Baiu2018,JMA layer high (<400 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),3.468782429948708,0.6373565714126215,6.153535956551707,True
+Baiu2018,JMA layer high (<400 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),0.07607335585741115,-0.3736875745781764,0.4855248062195692,False
+Baiu2018,JMA layer high (<400 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),3.8080605991993854,1.3754236228938062,6.392843546426954,True
+Baiu2018,JMA layer high (<400 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),3.2785108954165567,0.7847757778791966,5.954249138546768,True
+Baiu2018,JMA layer high (<400 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),2.1184424538022535,0.47247114262443884,3.979182127828603,True
+Baiu2018,JMA layer high (<400 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.7509059894897989,0.27671872228476424,1.1950461909775396,True
+Baiu2018,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.030216852487004786,-0.4919449950028971,0.5535694981391432,False
+Baiu2018,JMA layer high (<400 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.8648901371025817,0.20143428431042681,3.6471143843921134,True
+Baiu2018,JMA layer high (<400 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),3.0002268078449985,0.4714476526443269,5.693726644949831,True
+Baiu2018,JMA layer high (<400 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-3.3927090740912966,-6.089674839205691,-0.5632874292111971,True
+Baiu2018,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.8346732846155769,-3.6541869857864264,-0.395723914749815,True
+Baiu2018,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-2.9700099553579937,-5.711618942271648,-0.5472578340899545,True
+Baiu2018,JMA layer mid (400-700 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),1.836200430030714,0.6407341706390846,3.079651376701088,True
+Baiu2018,JMA layer mid (400-700 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),1.6329318954164433,0.07882747779221802,3.5512810840347124,True
+Baiu2018,JMA layer mid (400-700 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),0.0595059435976486,-1.4525982563885282,1.6549983324066988,False
+Baiu2018,JMA layer mid (400-700 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),-0.46627616383773995,-1.9466340845890313,0.8716017920980716,False
+Baiu2018,JMA layer mid (400-700 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),2.742030356047384,0.8584998148110613,4.53931359369737,True
+Baiu2018,JMA layer mid (400-700 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.8623303203449995,-0.8129430046336065,2.339971924243658,False
+Baiu2018,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",-0.2557336298570849,-1.6226343694873095,0.9000795680275143,False
+Baiu2018,JMA layer mid (400-700 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.1742918002223508,-0.46186013400270703,2.6527347442313505,False
+Baiu2018,JMA layer mid (400-700 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),1.143721023625992,-1.180395330905278,3.3362557228934393,False
+Baiu2018,JMA layer mid (400-700 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.20326853461427064,-2.164715715671989,1.3797477023817302,False
+Baiu2018,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.4300254300794357,-2.4648090928336375,-0.5570854025505626,True
+Baiu2018,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-1.399454653483077,-2.9208469397116605,-0.1415185903506038,True
+Baiu2018,JMA layer low (>=700 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),3.1637619770788863,1.281088109578266,6.957306549255636,True
+Baiu2018,JMA layer low (>=700 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),1.0511897483812795,-0.7126009763946053,4.652812160483052,False
+Baiu2018,JMA layer low (>=700 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),0.5301286297096577,-0.38095860693610817,3.7850854716226268,False
+Baiu2018,JMA layer low (>=700 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),3.2664036068337596,0.6002609857099572,5.082579130165483,True
+Baiu2018,JMA layer low (>=700 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),3.9539685037145693,0.9934128969308906,4.318083166272812,True
+Baiu2018,JMA layer low (>=700 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.752924222454288,-0.38095860693610817,4.698254870526817,False
+Baiu2018,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.12325177133783294,-0.9641325243103349,1.1197829159350627,False
+Baiu2018,JMA layer low (>=700 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),0.5458747356234159,-0.6727916305202197,2.563447091681603,False
+Baiu2018,JMA layer low (>=700 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),0.8282660465901408,-0.6727916305202197,3.8956413847726985,False
+Baiu2018,JMA layer low (>=700 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-2.1125722286976067,-3.3651499180637314,-1.2196452089584566,True
+Baiu2018,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-0.422622964285583,-2.4554774971671938,0.0,False
+Baiu2018,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-0.7050142752523079,-3.7876717902582895,0.0,False
+Baiu2018,own layer upper,TV-L1 default + JMA height  minus  JMA AMV (operational),3.4513103294304885,0.7712941349111803,5.968947708243726,True
+Baiu2018,own layer upper,TV-L1 tuned + JMA height  minus  JMA AMV (operational),0.04929511911519935,-0.4178539323990516,0.44373877119745325,False
+Baiu2018,own layer upper,JMA vector + EBBT height  minus  JMA AMV (operational),3.6353484111093612,1.2428648164087763,6.191484793928462,True
+Baiu2018,own layer upper,JMA vector + CLP median height  minus  JMA AMV (operational),3.172627620920408,0.7502194955826899,5.835003759727061,True
+Baiu2018,own layer upper,JMA vector + CLP top25 height  minus  JMA AMV (operational),2.1164179896518602,0.5267893054713181,3.943487993322888,True
+Baiu2018,own layer upper,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.5913524243557049,0.1114839471315494,1.0228951719442128,True
+Baiu2018,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",-0.06071201865745923,-0.5742824782975054,0.42307824395868854,False
+Baiu2018,own layer upper,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.8225585807166125,0.21169132710530103,3.5809319626897413,True
+Baiu2018,own layer upper,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),2.95133279030573,0.5231078527058355,5.637649283405063,True
+Baiu2018,own layer upper,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-3.402015210315289,-5.962101368856466,-0.7941159247435681,True
+Baiu2018,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.8832705993740717,-3.6250413285601137,-0.4895353803187112,True
+Baiu2018,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-3.0120448089631893,-5.700363704005982,-0.6341064649115316,True
+Baiu2018,own layer low,TV-L1 default + JMA height  minus  JMA AMV (operational),2.231690614281413,0.46382412494325326,3.25573873399961,True
+Baiu2018,own layer low,TV-L1 tuned + JMA height  minus  JMA AMV (operational),2.124852095076518,0.5611432565945783,4.528762012129935,True
+Baiu2018,own layer low,JMA vector + EBBT height  minus  JMA AMV (operational),3.5369712468231516,1.527378578378037,6.896441946330797,True
+Baiu2018,own layer low,JMA vector + CLP median height  minus  JMA AMV (operational),2.8274163590797032,0.49452245199083095,5.249791881530677,True
+Baiu2018,own layer low,JMA vector + CLP top25 height  minus  JMA AMV (operational),3.2894068176571567,2.0782136820373505,4.060100093929279,True
+Baiu2018,own layer low,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",3.5369712468231516,1.527378578378037,6.896441946330797,True
+Baiu2018,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",1.6598788310451207,0.2137451157092021,3.7162578557191615,True
+Baiu2018,own layer low,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.6598788310451207,0.2137451157092021,3.7162578557191615,True
+Baiu2018,own layer low,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),1.6598788310451207,0.2137451157092021,3.7162578557191615,True
+Baiu2018,own layer low,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.10683851920489484,-1.9485329085161434,3.2566027569689475,False
+Baiu2018,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",0.0,0.0,0.0,False
+Baiu2018,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",0.0,0.0,0.0,False
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 default + JMA height  minus  JMA AMV (operational),1.2799654587707803,0.16949011836592223,2.55638946366526,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 tuned + JMA height  minus  JMA AMV (operational),0.5082739727276611,-0.7306232613344731,1.791441568178561,False
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + EBBT height  minus  JMA AMV (operational),5.762638073573359,3.167315311581901,8.479439522588002,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + CLP median height  minus  JMA AMV (operational),1.5230860791088867,0.14041214048334133,3.198339810112735,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + CLP top25 height  minus  JMA AMV (operational),2.904082218825965,1.7571798909091205,4.241411289656351,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)","JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",1.8373213510517346,0.21872554127121224,3.143243690250589,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.20095088909635006,-1.0999854875185535,1.3910792506402998,False
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),2.1952566652566725,0.9235153869992125,3.261634676612154,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),4.389776419388707,2.367609281809913,6.649392957516164,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.7716914860431192,-2.1419599696275466,0.17834719153284848,False
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.9943057761603225,-3.036823811934039,-1.1402669428591399,True
+Baiu2018,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-4.188825530292357,-6.935510965463535,-1.6704626789056243,True
+Baiu2018,CLP pixel other cloud types,TV-L1 default + JMA height  minus  JMA AMV (operational),3.641456381351614,0.8112314483662003,6.394640797384316,True
+Baiu2018,CLP pixel other cloud types,TV-L1 tuned + JMA height  minus  JMA AMV (operational),0.09933329213578457,-0.30488918232545115,0.5072596118444332,False
+Baiu2018,CLP pixel other cloud types,JMA vector + EBBT height  minus  JMA AMV (operational),3.3881556277919236,0.8147777459788671,6.238008117080228,True
+Baiu2018,CLP pixel other cloud types,JMA vector + CLP median height  minus  JMA AMV (operational),3.32195389534646,0.7777077639012586,6.213666565675011,True
+Baiu2018,CLP pixel other cloud types,JMA vector + CLP top25 height  minus  JMA AMV (operational),2.0494666334779597,0.32423239525052744,4.043073718586146,True
+Baiu2018,CLP pixel other cloud types,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.6403049300060148,0.16338189813853746,1.083805460989919,True
+Baiu2018,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",-0.006745283135937363,-0.5130459648815557,0.49606982072433686,False
+Baiu2018,CLP pixel other cloud types,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.7777469183070442,0.07633838848234893,3.753948179102331,True
+Baiu2018,CLP pixel other cloud types,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),2.7170017078464737,0.08474477953288356,5.65051688536449,True
+Baiu2018,CLP pixel other cloud types,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-3.5421230892158295,-6.4365329840796575,-0.6738705641765774,True
+Baiu2018,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.7844922014429816,-3.733297001304363,-0.2619147564911813,True
+Baiu2018,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-2.723746990982411,-5.625060156553536,-0.13924637910022272,True
+Nanmadol2022,all,TV-L1 default + JMA height  minus  JMA AMV (operational),3.0653103215044784,1.9184446595048243,4.196722267115843,True
+Nanmadol2022,all,TV-L1 tuned + JMA height  minus  JMA AMV (operational),2.663206027876388,1.6847078051421676,3.979042374664354,True
+Nanmadol2022,all,JMA vector + EBBT height  minus  JMA AMV (operational),6.454650999375355,5.108350476167572,7.848187500365295,True
+Nanmadol2022,all,JMA vector + CLP median height  minus  JMA AMV (operational),4.340296275944432,3.42952353245079,5.314767130777416,True
+Nanmadol2022,all,JMA vector + CLP top25 height  minus  JMA AMV (operational),6.3397893284744296,4.917375978856581,7.917581291028796,True
+Nanmadol2022,all,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",4.229113815524965,3.067645090673515,5.576920890689729,True
+Nanmadol2022,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",1.8875136834040296,1.1113610650853845,2.7571867951354503,True
+Nanmadol2022,all,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),2.724629179229245,1.9128082967234865,3.6652307011740364,True
+Nanmadol2022,all,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),4.732004884720233,3.4380046789091128,6.0117403569638395,True
+Nanmadol2022,all,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.4021042936280903,-1.5094936675745936,0.6514822690440063,False
+Nanmadol2022,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-0.8371154958252154,-1.3710456683069896,-0.29891147406805,True
+Nanmadol2022,all,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-2.8444912013162034,-3.766576332430266,-1.8889284289608494,True
+Nanmadol2022,JMA layer high (<400 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),3.024888196470444,1.4833969567960128,4.636600392008434,True
+Nanmadol2022,JMA layer high (<400 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),2.872294452749532,1.5567069134280274,4.7558436520201735,True
+Nanmadol2022,JMA layer high (<400 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),8.354904464420253,6.70264338051323,10.256858909515705,True
+Nanmadol2022,JMA layer high (<400 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),4.281766998995188,3.2043816116232304,5.560150516180598,True
+Nanmadol2022,JMA layer high (<400 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),3.516070425763772,2.6794392738967217,4.513217068707395,True
+Nanmadol2022,JMA layer high (<400 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",4.695900700067613,3.1490787069447936,6.538661546584065,True
+Nanmadol2022,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.0189250008147823,1.0248609157786364,3.0008626865586607,True
+Nanmadol2022,JMA layer high (<400 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),3.2189196619670426,2.198029608617815,4.282465650721083,True
+Nanmadol2022,JMA layer high (<400 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),5.777737305657386,4.337262084906583,7.159474715339563,True
+Nanmadol2022,JMA layer high (<400 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.15259374372091195,-1.808319607936561,1.628150700003329,False
+Nanmadol2022,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.1999946611522603,-1.8875304601346314,-0.4779022704224788,True
+Nanmadol2022,JMA layer high (<400 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-3.7588123048426034,-4.772953822201077,-2.7166451373641727,True
+Nanmadol2022,JMA layer mid (400-700 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),1.178015737953504,0.2270894906782634,2.715388522898838,True
+Nanmadol2022,JMA layer mid (400-700 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),1.6957564867949397,0.5859545134345452,3.3049137809049802,True
+Nanmadol2022,JMA layer mid (400-700 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),0.30215032547099163,-0.528685139116485,1.4514341829754955,False
+Nanmadol2022,JMA layer mid (400-700 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),1.5029864151213541,0.9304554254979163,2.1490428849115952,True
+Nanmadol2022,JMA layer mid (400-700 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),8.33270145292057,6.147074058076856,9.858082626483613,True
+Nanmadol2022,JMA layer mid (400-700 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.4854489048762733,0.8647526747815807,4.578017414236389,True
+Nanmadol2022,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",0.739992103503007,-0.3966571194003865,2.2302462746936267,False
+Nanmadol2022,JMA layer mid (400-700 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),0.8039857776106274,-0.36247863530302193,2.3440992521869846,False
+Nanmadol2022,JMA layer mid (400-700 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),1.6508830489266133,0.24145218224849038,3.718937057164116,True
+Nanmadol2022,JMA layer mid (400-700 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,0.5177407488414358,0.13227811256825123,1.0769074793507762,True
+Nanmadol2022,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-0.06399367410762036,-0.7528387527262433,0.5416936380312459,False
+Nanmadol2022,JMA layer mid (400-700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-0.9108909454236063,-2.340623897491284,0.14175702972217466,False
+Nanmadol2022,JMA layer low (>=700 hPa),TV-L1 default + JMA height  minus  JMA AMV (operational),4.025177885567954,2.496130927498702,5.723766798853155,True
+Nanmadol2022,JMA layer low (>=700 hPa),TV-L1 tuned + JMA height  minus  JMA AMV (operational),2.555829761899516,1.37477478638367,4.133589644362685,True
+Nanmadol2022,JMA layer low (>=700 hPa),JMA vector + EBBT height  minus  JMA AMV (operational),1.3344842438986246,0.2907091059181255,2.6677663014543107,True
+Nanmadol2022,JMA layer low (>=700 hPa),JMA vector + CLP median height  minus  JMA AMV (operational),5.63598785649249,4.161751161743881,7.430057034539943,True
+Nanmadol2022,JMA layer low (>=700 hPa),JMA vector + CLP top25 height  minus  JMA AMV (operational),11.63368876116931,9.192329178296708,13.822708957385018,True
+Nanmadol2022,JMA layer low (>=700 hPa),"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",3.6480900567580568,2.18680260918869,5.421748522085559,True
+Nanmadol2022,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.042780453740499,0.8215714168103372,3.486699486185941,True
+Nanmadol2022,JMA layer low (>=700 hPa),Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),1.927740410729605,0.9176848142476688,3.1837455755761597,True
+Nanmadol2022,JMA layer low (>=700 hPa),Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),2.430380393590024,1.2750377593776125,3.8864242956122466,True
+Nanmadol2022,JMA layer low (>=700 hPa),TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-1.4693481236684383,-2.766088823938719,-0.2500230636436194,True
+Nanmadol2022,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",0.11504004301089399,-0.7234734990553128,1.2265382413680992,False
+Nanmadol2022,JMA layer low (>=700 hPa),"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-0.3875999398495251,-1.7040053230090615,0.9323469306019526,False
+Nanmadol2022,own layer upper,TV-L1 default + JMA height  minus  JMA AMV (operational),3.1124801886249465,1.7396870050140658,4.521912571599074,True
+Nanmadol2022,own layer upper,TV-L1 tuned + JMA height  minus  JMA AMV (operational),1.4959895207212108,0.9565137146513509,2.1602932308896468,True
+Nanmadol2022,own layer upper,JMA vector + EBBT height  minus  JMA AMV (operational),6.436771720113514,5.0438627800107945,7.786920788726923,True
+Nanmadol2022,own layer upper,JMA vector + CLP median height  minus  JMA AMV (operational),3.591332857126634,2.5448088084280966,4.753173346431923,True
+Nanmadol2022,own layer upper,JMA vector + CLP top25 height  minus  JMA AMV (operational),3.940909753264048,2.9399671944024814,5.052918121113033,True
+Nanmadol2022,own layer upper,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.7787062888015956,1.8070197357428717,3.92073577197821,True
+Nanmadol2022,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",1.7679228682453516,0.7757967451188367,2.7718747012438496,True
+Nanmadol2022,own layer upper,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),3.0103019413434193,2.1840693544982854,3.842873244817173,True
+Nanmadol2022,own layer upper,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),5.8650047611172,4.3898977893576765,7.303194805171224,True
+Nanmadol2022,own layer upper,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-1.6164906679037356,-2.9315507677779977,-0.3532087994967406,True
+Nanmadol2022,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.2423790730980677,-2.1014174907533016,-0.3910499228580442,True
+Nanmadol2022,own layer upper,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-4.097081892871849,-5.3601061056591925,-2.7530012114189595,True
+Nanmadol2022,own layer low,TV-L1 default + JMA height  minus  JMA AMV (operational),3.1229552018627595,1.4733312782925836,4.9658015033952525,True
+Nanmadol2022,own layer low,TV-L1 tuned + JMA height  minus  JMA AMV (operational),4.752818459744257,2.514793706187197,7.2712962945502655,True
+Nanmadol2022,own layer low,JMA vector + EBBT height  minus  JMA AMV (operational),6.704543684544272,4.190059406757361,9.148901092799854,True
+Nanmadol2022,own layer low,JMA vector + CLP median height  minus  JMA AMV (operational),5.816579839399968,4.5395438586545485,7.185765213369894,True
+Nanmadol2022,own layer low,JMA vector + CLP top25 height  minus  JMA AMV (operational),9.988889178557066,7.792044716061696,12.092896552441871,True
+Nanmadol2022,own layer low,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",6.704543684544272,4.190059406757361,9.148901092799854,True
+Nanmadol2022,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.248275729039176,0.5591884728526615,4.055783640173659,True
+Nanmadol2022,own layer low,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),2.248275729039176,0.5591884728526615,4.055783640173659,True
+Nanmadol2022,own layer low,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),2.248275729039176,0.5591884728526615,4.055783640173659,True
+Nanmadol2022,own layer low,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,1.6298632578814978,0.2279102945621007,2.9280400702714138,True
+Nanmadol2022,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",0.0,0.0,0.0,False
+Nanmadol2022,own layer low,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",0.0,0.0,0.0,False
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 default + JMA height  minus  JMA AMV (operational),3.887634992090864,1.949560671223562,5.937052169409361,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 tuned + JMA height  minus  JMA AMV (operational),3.691759479803502,2.0047774932416105,5.774144526371935,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + EBBT height  minus  JMA AMV (operational),9.63816621231802,8.011123949367505,11.21634434105104,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + CLP median height  minus  JMA AMV (operational),4.214285019565412,3.08795204409301,5.402188554413809,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",JMA vector + CLP top25 height  minus  JMA AMV (operational),6.852408715916554,5.266096256172567,8.575994526255892,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)","JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",5.66870860335045,3.6894204813943583,7.685494859397684,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.16672764651656,1.0211890076488372,3.2166162802659333,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),3.8136745787369017,2.4336258123975805,5.0770578830540485,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),7.166420270460402,5.627306149942291,8.424148052316779,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)",TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.19587551228736189,-2.395203862860911,1.7977260525804017,False
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-1.6469469322203416,-2.529873389606331,-0.6795644471423541,True
+Nanmadol2022,"CLP pixel cirrus (type 1, semi-transparent)","Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-4.999692623943842,-5.966171977003595,-3.9045068569248826,True
+Nanmadol2022,CLP pixel other cloud types,TV-L1 default + JMA height  minus  JMA AMV (operational),2.7236205326202576,1.6185687106417248,3.814504216505995,True
+Nanmadol2022,CLP pixel other cloud types,TV-L1 tuned + JMA height  minus  JMA AMV (operational),1.7455512147786285,1.1570198926725401,2.3965741559289966,True
+Nanmadol2022,CLP pixel other cloud types,JMA vector + EBBT height  minus  JMA AMV (operational),4.224471726544186,2.90401220821435,5.591951029936602,True
+Nanmadol2022,CLP pixel other cloud types,JMA vector + CLP median height  minus  JMA AMV (operational),3.9003733884479566,2.6233487351376303,5.172224324480885,True
+Nanmadol2022,CLP pixel other cloud types,JMA vector + CLP top25 height  minus  JMA AMV (operational),4.593056899441578,3.4435250915806583,5.933772170231446,True
+Nanmadol2022,CLP pixel other cloud types,"JMA vector + our height (CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",2.9799336418996436,1.9615006725249495,4.0596777106692254,True
+Nanmadol2022,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  JMA AMV (operational)",1.7563357727943938,0.7536228209538228,2.704511415622038,True
+Nanmadol2022,CLP pixel other cloud types,Our AMV with raw CLP top25 (no ML)  minus  JMA AMV (operational),2.1737657169525804,1.455904024392474,3.0114970613022662,True
+Nanmadol2022,CLP pixel other cloud types,Our AMV with EBBT only (no CLP)  minus  JMA AMV (operational),3.515724265484348,2.165233476843021,4.934398080805255,True
+Nanmadol2022,CLP pixel other cloud types,TV-L1 tuned + JMA height  minus  TV-L1 default + JMA height,-0.9780693178416291,-1.8584888098932577,-0.1010867997656522,True
+Nanmadol2022,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with raw CLP top25 (no ML)",-0.41742994415818657,-1.1398465100392579,0.24057527985449617,False
+Nanmadol2022,CLP pixel other cloud types,"Our AMV (TV-L1, CLP+ML upper, EBBT low)  minus  Our AMV with EBBT only (no CLP)",-1.7593884926899541,-2.7678344804145762,-0.6681090510550429,True

@@ -1,0 +1,11 @@
+case,step,N
+Baiu2018,JMA IR/VIS targets with three images and EBBT,2572
+Baiu2018,tracker QC passed,2376
+Baiu2018,CLP height available,2361
+Baiu2018,"radiosonde within 150 km, 1.5 h",1141
+Baiu2018,sonde wind at every height (paired sample),1141
+Nanmadol2022,JMA IR/VIS targets with three images and EBBT,16433
+Nanmadol2022,tracker QC passed,13596
+Nanmadol2022,CLP height available,13291
+Nanmadol2022,"radiosonde within 150 km, 1.5 h",2359
+Nanmadol2022,sonde wind at every height (paired sample),2285
